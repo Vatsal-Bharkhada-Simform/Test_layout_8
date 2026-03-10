@@ -63,20 +63,21 @@ aside{
     .nav{
         display: flex;
         flex-direction: column;
-        gap: .4rem;
+        gap: .8rem;
+        margin-bottom: 1rem;
 
         .nav__title{
             font-size: .8rem;
             font-weight: 700;
             color: #fff;
-            padding: .6rem .8rem;
+            padding: .6rem 1rem;
         }
 
         a {
             text-decoration: none;
             font-size: .8rem;
             color: #fff;
-            padding: .6rem .8rem;
+            padding: .6rem 1rem;
         }
 
         &:not( &> .nav__title){
